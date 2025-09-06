@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JSON and JS</title>
+</head>
+
+<body>
+    <h1>Student Information</h1>
+    <p id="student-list"></p>
+    <script>
+        //creation of object
+        var student = {
+            name: "Janet",
+            age: 23,
+            course: "Ict"
+        }
+        //convert the ogj into json
+        var JSONobj = JSON.stringify(student)
+        //display
+        document.getElementById("student-list").innerHTML = "JSON Format" + "<br>" + JSONobj;
+        //CONVERSION BACK TO AN OBJECT
+        var obj = JSON.parse(JSONobj)
+        //display
+        document.getElementById("student-list").innerHTML = "JSON Format" + "<br>" + obj.name + "<br>" + obj.course;
+
+
+    </script>
+</body>
+
+</html>

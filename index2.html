@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <h1>Callback Functions</h1>
+    <p id="result"></p>
+    <script>
+        function add(a, b, Callback) {
+            Callback((a + b) / 2);
+        }
+        add(10, 20, result => document.getElementById("result").innerHTML = "Average:" + result);
+    </script>
+</body>
+
+</html>
